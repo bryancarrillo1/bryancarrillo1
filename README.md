@@ -82,8 +82,8 @@ const developer = {
 ## What I'm Up To
 
 ```yaml
-currently_learning: ["System Design", "Machine Learning"]
-open_to: ["Internship Opportunities", "Collaboration"]
-hobbies: ["Working out", "Reading", "Gaming"]
+currently_learning: ["System Design", "Agentic Tools"]
+open_to: ["New Grad Opportunities", "Collaboration"]
+hobbies: ["Working out", "Reading", "Traveling"]
 ```
 

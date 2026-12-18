@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm Bryan
+# 👋 Hello, I'm Bryan!
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;Turning+Ideas+into+Code" alt="Typing SVG" />
 

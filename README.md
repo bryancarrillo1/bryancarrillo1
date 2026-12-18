@@ -28,10 +28,10 @@ const developer = {
     name: "Bryan Carrillo",
     location: "📍 Tampa, FL",
     currentRole: "CS Student @ UF",
-    code: ["JavaScript", "Python", "TypeScript", "Java"],
+    code: ["Python", "JavaScript", "TypeScript", "Rust"],
     technologies: {
         frontEnd: {
-            frameworks: ["React", "Next.js", "Vue"],
+            frameworks: ["React", "Next.js"],
             styling: ["Tailwind CSS", "Styled Components"]
         },
         backEnd: {
@@ -39,7 +39,7 @@ const developer = {
             databases: ["MongoDB", "PostgreSQL", "Firebase"]
         },
         devOps: ["AWS", "CI/CD", "Git"],
-        tools: ["VS Code", "Postman"]
+        tools: ["Docker", "Claude Code", "VS Code", "Postman"]
     },
     currentFocus: "Building scalable, impactful web applications",
 };
@@ -55,7 +55,6 @@ const developer = {
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### Frontend
 ![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
